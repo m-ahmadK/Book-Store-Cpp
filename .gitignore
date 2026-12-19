@@ -1,0 +1,8 @@
+.bookstore-admin
+.purchase-pending
+BOOKSTORE.txt.new
+SALES_REPORT.txt.new
+SALES_REPORT.txt
+/store
+/store.exe
+__pycache__/
